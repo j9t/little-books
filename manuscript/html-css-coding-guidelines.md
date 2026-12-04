@@ -576,7 +576,7 @@ Unless dealing with CSS validator bugs or relying on proprietary syntax, use val
 
 Use tools such as the [W3C CSS validator](https://jigsaw.w3.org/css-validator/) to test.
 
-Using valid CSS is a baseline quality attribute that allows to spot CSS code that may not have an effect, and that can be removed. It ensures proper CSS usage.
+Using valid CSS is a baseline quality attribute that allows spotting CSS code that may not have an effect, and that can be removed. It ensures proper CSS usage.
 
 #### Avoid User Agent Detection and CSS “Hacks”
 
