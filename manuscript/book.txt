@@ -1,3 +1,4 @@
+settings.md
 intro.md
 html-css-frameworks.md
 html-css-coding-guidelines.md
