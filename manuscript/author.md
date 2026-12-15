@@ -25,7 +25,7 @@ Available on [Amazon](https://www.amazon.com/dp/B0B4SD84B2/), [Apple Books](http
 
 ## [_CSS Optimization Basics_](https://meiert.com/blog/css-optimization-basics/) (2018)
 
-> Are you unsure about your style sheets’ quality, or whether you’ve maxed out your options? _CSS Optimization Basics_ covers the necessary mindsets, discusses the main optimization methods, and presents useful resources to write higher-quality CSS.
+> Are you unsure about the quality of your style sheets, or whether you’ve maxed out your options? _CSS Optimization Basics_ covers the necessary mindsets, discusses the main optimization methods, and presents useful resources to write higher-quality CSS.
 
 Available on [Amazon](https://www.amazon.com/dp/B07TVW1ZT8/), [Apple Books](https://books.apple.com/us/book/css-optimization-basics/id1571260941), [Kobo](https://www.kobo.com/us/en/ebook/css-optimization-basics), [Google Play Books](https://play.google.com/store/books/details/Jens_Oliver_Meiert_CSS_Optimization_Basics?id=xgTfDwAAQBAJ), and [Leanpub](https://leanpub.com/css-optimization-basics).
 
