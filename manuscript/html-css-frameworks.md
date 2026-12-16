@@ -134,11 +134,11 @@ The internal framework is safe to use or develop in every case because that’s 
 
 The development of an external framework is safest only with an experienced web developer, who can, following the principles outlined in this book, skillfully build and document it so that it has a better chance to be useful, at a low cost-benefit ratio. For the less experienced developer or the one in a hurry, use of an external framework is thought to be more viable simply because things matter a lot less for him; they may discern few impacts in quality, and they may not yet have a long-term vision for their project.
 
-I> ### Compilation Frameworks
-I>
-I> Compilation frameworks are frameworks that include third-party style sheets and scripts. These may be public reset style sheets, but can extend to elaborate UI elements. Skeleton, for example, [used to build on Normalize.css](https://web.archive.org/web/20151207011926/http://responsive.vermilion.com/compare.php?framework=skeleton), while Blueprint is thought to incorporate [Eric A. Meyer’s CSS reset](https://meyerweb.com/eric/tools/css/reset/). [WrapBootstrap](https://web.archive.org/web/20250603102125/https://wrapbootstrap.com/) and [Flat UI Pro](https://designmodo.com/flat/) are arguably compilation frameworks because they extend Bootstrap, but we typically find the compilation framework species internally, when institutions build their own frameworks based on existing public ones.
-I>
-I> We don’t cover compilation frameworks in more detail because they expand on the external frameworks we do cover. But to err on the safe side: Composite frameworks mean composite problems, and there’s extra work involved in testing and maintaining. Special attention is in order.
+A> ### Compilation Frameworks
+A>
+A> Compilation frameworks are frameworks that include third-party style sheets and scripts. These may be public reset style sheets, but can extend to elaborate UI elements. Skeleton, for example, [used to build on Normalize.css](https://web.archive.org/web/20151207011926/http://responsive.vermilion.com/compare.php?framework=skeleton), while Blueprint is thought to incorporate [Eric A. Meyer’s CSS reset](https://meyerweb.com/eric/tools/css/reset/). [WrapBootstrap](https://web.archive.org/web/20250603102125/https://wrapbootstrap.com/) and [Flat UI Pro](https://designmodo.com/flat/) are arguably compilation frameworks because they extend Bootstrap, but we typically find the compilation framework species internally, when institutions build their own frameworks based on existing public ones.
+A>
+A> We don’t cover compilation frameworks in more detail because they expand on the external frameworks we do cover. But to err on the safe side: Composite frameworks mean composite problems, and there’s extra work involved in testing and maintaining. Special attention is in order.
 
 ### Popular Frameworks
 
@@ -334,9 +334,9 @@ To make frameworks more extensible:
 * Specify where new and rarely used code should be located (also a framework user responsibility).
 * Regularly review new and rarely used code, to either make part of framework or remove (also a framework user responsibility).
 
-D> Despite all my experience and convictions, I’ve phrased these rules as strong recommendations. I was tempted to say “must,” “must,” “must.” Whenever we like more dogma in our web development life, we use this verb.
-D>
-D> Another thing before we move on: No matter the quality of the framework, the _goal_ for its use is always on the owners and developers. Frameworks can be likened to cars: A good car should be, say, safe, easy to handle, and economical. And so a good framework should be tailored, usable, and extensible. But just as we look at the driver to know the destination for their car, we look at the developer to know the goals for the framework they’re using. We can drive a framework against the wall as we can a car, which is the reason we differentiate between experts and novices. Just to get this out there: A framework doesn’t drive itself.
+A> Despite all my experience and convictions, I’ve phrased these rules as strong recommendations. I was tempted to say “must,” “must,” “must.” Whenever we like more dogma in our web development life, we use this verb.
+A>
+A> Another thing before we move on: No matter the quality of the framework, the _goal_ for its use is always on the owners and developers. Frameworks can be likened to cars: A good car should be, say, safe, easy to handle, and economical. And so a good framework should be tailored, usable, and extensible. But just as we look at the driver to know the destination for their car, we look at the developer to know the goals for the framework they’re using. We can drive a framework against the wall as we can a car, which is the reason we differentiate between experts and novices. Just to get this out there: A framework doesn’t drive itself.
 
 {pagebreak}
 
@@ -404,11 +404,11 @@ The example, simplified as it is, shows how a seemingly innocent change can have
 
 The remedy: For internal frameworks, update the framework, or leave things as they are (as in, no overwriting). For external frameworks, leave things as they are, or create a separate pattern that does the job (like an alternative header, with different markup). Stay away from forking or “patch improvements”; solve issues at the core, or not at all (that is, live with what the framework offers).
 
-D> The more complex the project and the bigger the organization, the harder it can be to exercise the necessary discipline. Everyone working with a framework needs to follow these two rules, however, to achieve the highest levels of quality and consistency.
+A> The more complex the project and the bigger the organization, the harder it can be to exercise the necessary discipline. Everyone working with a framework needs to follow these two rules, however, to achieve the highest levels of quality and consistency.
 
-I> [This used to be a longer section about overwriting vs. extending. An edited conclusion seems to suffice:]
-I>
-I> Overwriting styling in other places of our style sheets can not only have side effects and introduce inconsistencies, but make our work extremely complicated. We may face two challenges on debugging: First, what happens exactly, and second, where does it happen?
+A> [This used to be a longer section about overwriting vs. extending. An edited conclusion seems to suffice:]
+A>
+A> Overwriting styling in other places of our style sheets can not only have side effects and introduce inconsistencies, but make our work extremely complicated. We may face two challenges on debugging: First, what happens exactly, and second, where does it happen?
 
 {pagebreak}
 
@@ -587,16 +587,16 @@ Framework sites and announcement lists are particularly noteworthy, as they pay 
 
 Support also falls into the logistics category. It doesn’t get more attention here because, for one, we integrate support along the way—in quality goals and principles, in documentation and logistics—and for another, support is more of a tangential topic that depends on the complexity and context of the framework and the problems it tries to solve.
 
-D> To repeat, for expert framework development, we need to pay special attention to:
-D>
-D> * Principles
-D> * Prototype
-D> * Quality management
-D> * Maintenance
-D> * Documentation
-D> * Logistics
-D>
-D> As these are ordered in descending order of importance, our frameworks can probably survive with poor support and gaping docs, but sacrifices in vision, testing, and commitment are likely to break their necks.
+A> To repeat, for expert framework development, we need to pay special attention to:
+A>
+A> * Principles
+A> * Prototype
+A> * Quality management
+A> * Maintenance
+A> * Documentation
+A> * Logistics
+A>
+A> As these are ordered in descending order of importance, our frameworks can probably survive with poor support and gaping docs, but sacrifices in vision, testing, and commitment are likely to break their necks.
 
 {pagebreak}
 
@@ -620,11 +620,11 @@ Outside of major structural changes or prolonged resource shortages, if we do no
 
 Maintenance doesn’t mean we should continuously _change_ a framework—that may even be hurtful, especially for external frameworks because of the nuisance it creates. Rather, we should regularly monitor, test, and tweak the framework to keep it up-to-date. Such care pays off in many ways, be it because it reduces the need for more drastic changes (like relaunches, which are pricey) or because everyone’s staying in touch and familiar with the framework.
 
-I> ### A Vision of Web Development
-I>
-I> There’s one thing every web developer should aspire to: writing the most minimal, semantically appropriate, valid HTML, and then never changing it. “Never” not in a sense of denial and refusal, since structural changes can always require modifications, but in the sense of a guiding light. The idea of minimal, semantically appropriate, valid markup brings the most out of us as web developers. It leads us not only to supreme markup quality, but pushes us to acquire and exhibit bigger powers in our style sheets and scripts.
-I>
-I> The vision is one of highest efficiency, to handle presentational changes only through CSS and behavioral ones only through JavaScript updates. Writing HTML, design-agnostic as it should be, has always been underestimated; it’s the hardest to write well.
+A> ### A Vision of Web Development
+A>
+A> There’s one thing every web developer should aspire to: writing the most minimal, semantically appropriate, valid HTML, and then never changing it. “Never” not in a sense of denial and refusal, since structural changes can always require modifications, but in the sense of a guiding light. The idea of minimal, semantically appropriate, valid markup brings the most out of us as web developers. It leads us not only to supreme markup quality, but pushes us to acquire and exhibit bigger powers in our style sheets and scripts.
+A>
+A> The vision is one of highest efficiency, to handle presentational changes only through CSS and behavioral ones only through JavaScript updates. Writing HTML, design-agnostic as it should be, has always been underestimated; it’s the hardest to write well.
 
 ### Lack of Accuracy
 

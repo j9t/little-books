@@ -70,7 +70,7 @@ Security is critical, but it’s also tricky in the light of website quality con
 
 Let’s go over some tools that are available to us (primarily with a focus on those that are web-based). The responsible website owner should employ additional, notably inner-organizational means to ensure that their services and the data those services gather are secure.
 
-I> These resources had been collected in 2016. They were updated and augmented in 2021 with a focus on web-based tools, which is why you now find few extensions, CLI tools, and scripts, as well as no packages. If you like web-based tools, you find even more on one of my websites, [dxsrc](https://dxsrc.org/tools/), and on one by Stefan Judis, [Tiny Helpers](https://tiny-helpers.dev/).
+A> These resources had been collected in 2016. They were updated and augmented in 2021 with a focus on web-based tools, which is why you now find few extensions, CLI tools, and scripts, as well as no packages. If you like web-based tools, you find even more on one of my websites, [dxsrc](https://dxsrc.org/tools/), and on one by Stefan Judis, [Tiny Helpers](https://tiny-helpers.dev/).
 
 * [Abuse Contact Lookup](https://viewdns.info/abuselookup/)
 * [AES Encrypter and Decrypter](https://www.devglan.com/online-tools/aes-encryption-decryption)
@@ -491,7 +491,7 @@ The more a quality initiative grows and matures, the more tools and methods it m
 
 The following serves as an overview of web-based tools, browser extensions, command-line tools, scripts, and bookmarklets. It’s not complete; it lacks important tools; but many tools come with my endorsement, and the promise to serve you.
 
-I> These resources had been collected in 2016. They were updated and augmented in 2021 with a focus on web-based tools, which is why you now find few extensions, CLI tools, and scripts, as well as no packages. If you like web-based tools, you find even more on one of my websites, [Frontend Dogma](https://dxsrc.org/tools/), and on one by Stefan Judis, [Tiny Helpers](https://tiny-helpers.dev/).
+A> These resources had been collected in 2016. They were updated and augmented in 2021 with a focus on web-based tools, which is why you now find few extensions, CLI tools, and scripts, as well as no packages. If you like web-based tools, you find even more on one of my websites, [Frontend Dogma](https://dxsrc.org/tools/), and on one by Stefan Judis, [Tiny Helpers](https://tiny-helpers.dev/).
 
 * [Abuse Contact Lookup](https://viewdns.info/abuselookup/)
 * [Accessibility Checker (AATT; automated; command-line tool)](https://github.com/paypal/AATT)
