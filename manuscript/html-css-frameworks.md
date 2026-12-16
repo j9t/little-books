@@ -232,30 +232,30 @@ And then, requirements change just as the times: How do we work with the framewo
 
 We’re being professional and reasonable when we demand quality. We gain extra confidence, then, by wanting frameworks that are also tailored, usable, and extensible. Let’s look at these three special attributes a little closer and point out the options developers have to get a framework to that state.
 
-I> ### On Quality
-I>
-I> It’s easy to just say “quality,” and, “yes, I’ll have that, too.” But what exactly _is_ quality? Or, for our purposes, what is quality code? When we think about it—consider lifting our eyes from these pages, and think code quality—we won’t struggle to find more than just the ideals of tailored, usable, and extensible. There’s also:
-I>
-I> * fast
-I> * accessible
-I> * semantic
-I> * robust
-I> * scalable
-I> * documented
-I> * maintainable
-I> * valid
-I> * self-explaining
-I> * consistent
-I> * state-of-the-art
-I> * simple
-I> * compact
-I> * flexible
-I> * tested
-I> * fault-tolerant
-I> * self-correcting
-I> * “automagical”
-I>
-I> …and this doesn’t even include anything emotional we may want to attach to quality, like “pleasant” or “fun.” But what we see is that quality has many different faces.
+A> ### On Quality
+A>
+A> It’s easy to just say “quality,” and, “yes, I’ll have that, too.” But what exactly _is_ quality? Or, for our purposes, what is quality code? When we think about it—consider lifting our eyes from these pages, and think code quality—we won’t struggle to find more than just the ideals of tailored, usable, and extensible. There’s also:
+A>
+A> * fast
+A> * accessible
+A> * semantic
+A> * robust
+A> * scalable
+A> * documented
+A> * maintainable
+A> * valid
+A> * self-explaining
+A> * consistent
+A> * state-of-the-art
+A> * simple
+A> * compact
+A> * flexible
+A> * tested
+A> * fault-tolerant
+A> * self-correcting
+A> * “automagical”
+A>
+A> …and this doesn’t even include anything emotional we may want to attach to quality, like “pleasant” or “fun.” But what we see is that quality has many different faces.
 
 ### 1. A Framework Should Be Tailored
 
@@ -491,13 +491,13 @@ For another, in any framework, a commitment to maintenance acts like another for
 
 A framework, solving widespread and complex development and design issues, comes with an express obligation to maintenance.
 
-I> ### Maintaining and Breaking
-I>
-I> A word of caution: While we, as framework developers, need to show responsibility and exercise thorough care not to break anything with framework updates, we must also not worry too much about breaking something. On the question what the most important thing was when creating and maintaining frameworks, I [responded a few years ago](https://plus.google.com/+JensOMeiert/posts/4aVAQhJvnh6):
-I>
-I> > The more used and hence successful a framework is, the more likely it is that things will break over regular maintenance. […] maintenance is key, yet avoiding things to break is impossible, and the attempt alone unbelievably expensive. And then, while things go wrong, things never go wrong badly. And that leads back to setting expectations: […] people should embrace, not fear, updates to them.
-I>
-I> I believe that this advice is still sound. Code can’t afford anxiety. If we developers do our homework, occasional breaks can even be a good thing (and maybe the only thing) to educate framework users about ground rules and proper framework usage, and to expose other coding-related issues. As developers we sometimes have to make tough choices.
+A> ### Maintaining and Breaking
+A>
+A> A word of caution: While we, as framework developers, need to show responsibility and exercise thorough care not to break anything with framework updates, we must also not worry too much about breaking something. On the question what the most important thing was when creating and maintaining frameworks, I [responded a few years ago](https://plus.google.com/+JensOMeiert/posts/4aVAQhJvnh6):
+A>
+A> > The more used and hence successful a framework is, the more likely it is that things will break over regular maintenance. […] maintenance is key, yet avoiding things to break is impossible, and the attempt alone unbelievably expensive. And then, while things go wrong, things never go wrong badly. And that leads back to setting expectations: […] people should embrace, not fear, updates to them.
+A>
+A> I believe that this advice is still sound. Code can’t afford anxiety. If we developers do our homework, occasional breaks can even be a good thing (and maybe the only thing) to educate framework users about ground rules and proper framework usage, and to expose other coding-related issues. As developers we sometimes have to make tough choices.
 
 #### Updates
 
@@ -517,41 +517,41 @@ Here are a few tricks to make framework updates easier:
 
 What we’re assuming here is that we’re not continuously “versioning” frameworks (a note that predates not only frontend packages, but also [semantic versioning](https://semver.org/)). That’s the practice of shipping a framework—let’s say, _foo_—and when the first changes come, not updating _foo_, but shipping _foo-2_. And then _foo-3_. And so on. This practice may be an _option_ for us, but not a rule. The rule should be to update the framework itself, per the ideas listed here. The reason is that versioning defeats the purpose and [advantage of CSS](https://meiert.com/blog/advantage-of-css/) (similarly for JavaScript), which are immediate changes, supported by separation of concerns (HTML for structure, CSS for presentation, and JavaScript for behavior). We’ll touch on the vision behind this shortly, but we should strive to do all updates through what we already have. And only for major changes do we look into our toolbox and, always carefully, reconsider versioning.
 
-I> ### Test Bookmarklets
-I>
-I> CSS bookmarklets are a great low-tech way of allowing users to test framework changes. A short example:
-I>
-I> Framework:
-I>
-I> ```css
-I> article {
-I>   margin: auto;
-I>   width: 50%;
-I> }
-I> ```
-I>
-I> Framework after update:
-I>
-I> ```css
-I> article {
-I>   width: 90%;
-I> }
-I> ```
-I>
-I> To prepare a test for the update and make sure everything keeps working as intended, take all the changed declarations and all the _removed_ declarations, set the removed declarations’ properties to their defaults, and on that basis, generate the testing rules:
-I>
-I> Test style sheet:
-I>
-I> ```css
-I> article {
-I>   margin: 0;
-I>   width: 90%;
-I> }
-I> ```
-I>
-I> We’re simplifying here by assuming that `<article>` doesn’t pick up margin values from anywhere else. `margin` has to be set because while it has been removed from the new framework, it would still be applied through the old framework, which is in effect on the pages where we want to test the new code. So the test style sheet needs to neutralize all old code—something we could in really tricky cases, as a last resort, also attempt through [the `all` property](https://www.w3.org/TR/css3-cascade/#all-shorthand).
-I>
-I> Jesse Ruderman’s [bookmarklet generator](https://www.squarefree.com/userstyles/make-bookmarklet.html) is a fine little tool to turn test code into a bookmarklet (by pasting the test CSS and copying bookmarklet code). That bookmarklet can then be provided to any framework user, along with a way to report problems.
+A> ### Test Bookmarklets
+A>
+A> CSS bookmarklets are a great low-tech way of allowing users to test framework changes. A short example:
+A>
+A> Framework:
+A>
+A> ```css
+A> article {
+A>   margin: auto;
+A>   width: 50%;
+A> }
+A> ```
+A>
+A> Framework after update:
+A>
+A> ```css
+A> article {
+A>   width: 90%;
+A> }
+A> ```
+A>
+A> To prepare a test for the update and make sure everything keeps working as intended, take all the changed declarations and all the _removed_ declarations, set the removed declarations’ properties to their defaults, and on that basis, generate the testing rules:
+A>
+A> Test style sheet:
+A>
+A> ```css
+A> article {
+A>   margin: 0;
+A>   width: 90%;
+A> }
+A> ```
+A>
+A> We’re simplifying here by assuming that `<article>` doesn’t pick up margin values from anywhere else. `margin` has to be set because while it has been removed from the new framework, it would still be applied through the old framework, which is in effect on the pages where we want to test the new code. So the test style sheet needs to neutralize all old code—something we could in really tricky cases, as a last resort, also attempt through [the `all` property](https://www.w3.org/TR/css3-cascade/#all-shorthand).
+A>
+A> Jesse Ruderman’s [bookmarklet generator](https://www.squarefree.com/userstyles/make-bookmarklet.html) is a fine little tool to turn test code into a bookmarklet (by pasting the test CSS and copying bookmarklet code). That bookmarklet can then be provided to any framework user, along with a way to report problems.
 
 ### Documentation
 
