@@ -9,7 +9,7 @@ Other titles by Jens Oliver Meiert:
 
 > What is 3P? Afferent coupling? Strict evaluation? What are CPH, cHTML, and CMF? How about Vanadium, OPcache, or Auto Forms Mode? Covering more than 4,000 terms and concepts, and including explanations from Wikipedia and MDN Web Docs, _The Web Development Glossary 4K_ provides an overview of web development unlike any other book or site.
 
-Available on [Apple Books](https://books.apple.com/us/book/the-web-development-glossary-4k/id6760966634), [Google Play Books](https://play.google.com/store/books/details?id=WuDKEQAAQBAJ), and [Leanpub](https://leanpub.com/web-development-glossary-4k). (Try the glossary online at [WebGlossary.info](https://webglossary.info/)!)
+Available on [Apple Books](https://books.apple.com/us/book/the-web-development-glossary-4k/id6760966634), [Google Play Books](https://play.google.com/store/books/details?id=WuDKEQAAQBAJ), and [Leanpub](https://leanpub.com/web-development-glossary-4k). (The book is the most current edition. For quick lookups, bookmark [WebGlossary.info](https://webglossary.info/).)
 
 ## [_On Web Development II_](https://meiert.com/blog/on-web-development-2/) (2025)
 
