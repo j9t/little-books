@@ -406,7 +406,7 @@ The listed quality checks look at compliance, comparing code strings against pre
 * [HTML Optimizer (HtmlWasher)](https://www.htmlwasher.com/)
 * [JSON Formatter (Curious Concept)](https://jsonformatter.curiousconcept.com/)
 * [JSON Formatter (FracturedJson)](https://j-brooke.github.io/FracturedJson/)
-* [JSON Formatter and Minifier](https://jsoncompare.com/)
+* [JSON Formatter and Validator](https://jsonindenter.com/)
 * [SQL Formatter](https://sqlformat.org/)
 * [XML Formatter](https://jsonformatter.org/xml-formatter)
 
@@ -597,7 +597,7 @@ A> These resources had been collected in 2016. They were updated and augmented i
 * [JavaScript Minifier](https://jscompress.com/)
 * [JSON Formatter (Curious Concept)](https://jsonformatter.curiousconcept.com/)
 * [JSON Formatter (FracturedJson)](https://j-brooke.github.io/FracturedJson/)
-* [JSON Formatter and Minifier](https://jsoncompare.com/)
+* [JSON Formatter and Validator](https://jsonindenter.com/)
 * [JSON Validator (FreeFormatter.com)](https://jsonlint.com/)
 * [JSON Validator (JSON Compare)](https://jsoncompare.com/)
 * [Layout Bug Tester (script)](https://code.google.com/archive/p/fighting-layout-bugs/)
